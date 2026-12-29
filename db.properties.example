@@ -1,0 +1,5 @@
+# Copie este arquivo para db.properties e informe os dados do seu MySQL.
+# O arquivo db.properties real não deve ser enviado ao GitHub com sua senha.
+db.url=jdbc:mysql://localhost:3306/electroflow?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Sao_Paulo&characterEncoding=UTF-8
+db.user=root
+db.password=COLOQUE_SUA_SENHA_AQUI

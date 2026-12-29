@@ -1,0 +1,14 @@
+ELECTROFLOW – ETAPA 4
+
+1. Abra o MySQL Workbench e conecte ao MySQL Server 8.0.
+2. Abra database/electroflow.sql e execute o script inteiro.
+3. Na pasta principal do projeto, copie db.properties.example e renomeie a cópia para db.properties.
+4. Edite db.properties e informe a senha do seu usuário MySQL na propriedade db.password. Não use aspas.
+5. No NetBeans, abra a pasta ElectroFlow_Etapa4 como projeto Maven.
+6. Aguarde o Maven baixar as dependências e execute Main.java.
+
+Acesso inicial ao sistema:
+E-mail: admin@electroflow.local
+Senha: Admin@123
+
+IMPORTANTE: db.properties contém credenciais locais e não deve ser compartilhado nem enviado ao GitHub. O arquivo db.properties.example é apenas um modelo.
